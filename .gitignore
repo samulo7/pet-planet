@@ -1,0 +1,29 @@
+# --- Node.js ---
+node_modules/
+package-lock.json
+dist/
+
+# --- Go ---
+/bin/
+/out/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+go.work
+
+# --- 数据库与临时文件 ---
+tmp/
+*.log
+migrations/*.sql.bak
+
+# --- 个人配置与敏感信息 ---
+.env
+.codex/
+auth.json
+config.toml
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db

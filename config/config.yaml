@@ -1,0 +1,35 @@
+﻿app:
+  name: pet-planet
+  env: development
+
+server:
+  port: 8080
+  read_timeout: 10s
+  write_timeout: 10s
+
+database:
+  host: "localhost"
+  port: 3306
+  user: "root"
+  password: "454142349lltc"  # 👈 改成你的MySQL密码
+  dbname: "petplanet"        # 👈 字段名改成和 Config.DatabaseConfig 对应
+  max_idle_conns: 10
+  max_open_conns: 100
+  conn_max_lifetime: 1h
+
+jwt:
+  secret: your_jwt_secret_key_change_in_production
+  expire_hours: 24
+
+redis:
+  host: 127.0.0.1
+  port: 6379
+  password: ""
+  db: 0
+
+oss:
+  provider: aliyun
+  access_key: ${ALIBABA_CLOUD_ACCESS_KEY_ID}
+  secret_key: ${ALIBABA_CLOUD_ACCESS_KEY_SECRET}
+  bucket: petplanet1204
+  endpoint: oss-cn-beijing.aliyuncs.com
