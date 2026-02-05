@@ -1,0 +1,39 @@
+# 宠物星球 (Pet-Planet) 配置文件模板
+# 使用方法: 复制本文件为 config.yaml 并根据实际环境修改参数
+
+app:
+  name: pet-planet
+  env: development  # 可选: development, test, production
+
+server:
+  port: 8080
+  read_timeout: 10s
+  write_timeout: 10s
+
+database:
+  host: "localhost"
+  port: 3306
+  user: "root"
+  password: ""      # 👈 必填: 请填写你的 MySQL 数据库密码
+  dbname: "petplanet"
+  max_idle_conns: 10
+  max_open_conns: 100
+  conn_max_lifetime: 1h
+
+jwt:
+  secret: ""        # 👈 必填: 请生成一个长随机字符串作为 JWT 签名密钥
+  expire_hours: 24
+
+redis:
+  host: "127.0.0.1"
+  port: 6379
+  password: ""      # 如果你的 Redis 设置了密码请填写
+  db: 0
+
+oss:
+  provider: aliyun
+  # 建议在生产环境使用系统环境变量，或者在此处填写本地测试 Key
+  access_key: ""    # 👈 必填: 阿里云 AccessKey ID
+  secret_key: ""    # 👈 必填: 阿里云 AccessKey Secret
+  bucket: petplanet1204
+  endpoint: oss-cn-beijing.aliyuncs.com
