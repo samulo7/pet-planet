@@ -22,9 +22,9 @@ migrations/*.sql.bak
 .env
 .codex/
 auth.json
+config/config.yaml
 config.toml
 config.yaml
-config.toml
 
 # --- 系统文件 ---
 .DS_Store
